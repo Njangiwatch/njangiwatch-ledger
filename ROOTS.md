@@ -89,3 +89,4 @@ Toute modification retroactive d'une capture change la racine et devient donc de
 | 2026-12-02T2038Z | incremental | `61ed285527d388a86ca2bdbde2becaa6a973e8f44a4e708fe6467b8ab11d2fec` | 386 | 218473302 |
 | 2026-12-03T2043Z | incremental | `fb34233eadd40bed8f1ba44791f524b8354a2e2946545073ed44b2b5ccb00dc7` | 353 | 229103483 |
 | 2026-12-05T0834Z | incremental | `38abfc5d878cb5620cf07a81144823006185e5581ea92f878560b6a72c90bd3d` | 370 | 222930819 |
+| 2026-12-06T0836Z | incremental | `3feb8d77109ae27e760efc84156e13dd4c5b52795a88a5e140b70a604bf422d8` | 319 | 214737045 |
